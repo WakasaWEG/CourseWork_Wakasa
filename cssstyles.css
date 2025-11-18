@@ -1,0 +1,313 @@
+/* ===== БАЗОВЫЕ НАСТРОЙКИ СТРАНИЦЫ ===== */
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background: #eef3ff;
+    color: #333;
+}
+
+main {
+    flex: 1;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ===== ШАПКА / НАВИГАЦИЯ ===== */
+
+header {
+    background: #0c63ce;
+    color: white;
+    padding: 15px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    font-size: 18px;
+}
+
+nav a {
+    color: white;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #cfe6ff;
+}
+
+.nav-user {
+    color: #e0ecff;
+    font-weight: 500;
+}
+
+
+/* ===== ГЛАВНАЯ: КАРТОЧКИ КРУИЗОВ ===== */
+
+.cruise-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.cruise-card {
+    width: 320px;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.cruise-card:hover {
+    transform: scale(1.03);
+}
+
+.cruise-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.cruise-info {
+    padding: 15px;
+}
+
+.cruise-info h2 {
+    margin: 0 0 10px;
+}
+
+.cruise-info p {
+    margin: 4px 0;
+}
+
+.btn-book {
+    display: block;
+    text-align: center;
+    margin-top: 12px;
+    padding: 10px;
+    background: #1486ff;
+    color: white;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn-book:hover {
+    background: #005fcc;
+}
+
+
+/* ===== ОБЩИЕ ФОРМЫ (ЛОГИН, РЕГИСТРАЦИЯ, БРОНИРОВАНИЕ) ===== */
+
+.booking-wrapper {
+    width: 100%;
+    max-width: 650px;
+    margin: 25px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    box-sizing: border-box;
+}
+
+.booking-form label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 3px;
+}
+
+.booking-form select,
+.booking-form input,
+.booking-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.booking-form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #0074d9;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.booking-form button:hover {
+    background: #005bb5;
+}
+
+.error-message {
+    color: red;
+    text-align: center;
+    font-size: 18px;
+    padding: 10px;
+}
+
+
+/* ===== СХЕМА ПАЛУБ / КАЮТЫ НА БРОНИРОВАНИИ ===== */
+
+.deck-title {
+    font-size: 18px;
+    margin: 15px 0 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.deck-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-items: center;
+}
+
+.cabin-btn {
+    border: 2px solid #4c8bff;
+    padding: 12px;
+    width: 90px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 6px;
+    background: #ffffff;
+    transition: 0.2s;
+    font-weight: bold;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.cabin-btn:hover {
+    background: #dbe7ff;
+}
+
+.cabin-unavailable {
+    background: #dddddd;
+    border-color: #888888;
+    cursor: not-allowed;
+    color: #555555;
+}
+
+.cabin-selected {
+    background: #4c8bff;
+    color: #ffffff;
+}
+
+.cabin-price {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+
+/* ===== ТАБЛИЦЫ: ПРОФИЛЬ И АДМИНКА ===== */
+
+.profile-table,
+.admin-table {
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.profile-table th, .profile-table td,
+.admin-table th, .admin-table td {
+    border: 1px solid #dce3ff;
+    padding: 12px;
+    text-align: center;
+}
+
+.profile-table th,
+.admin-table th {
+    background: #1486ff;
+    color: white;
+}
+
+.profile-table tr:nth-child(even),
+.admin-table tr:nth-child(even) {
+    background: #f2f6ff;
+}
+
+.admin-table select {
+    padding: 6px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+.admin-table button {
+    padding: 6px 10px;
+    border: none;
+    background: #2763c4;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.admin-table button:hover {
+    background: #193f80;
+}
+
+
+/* ===== ФУТЕР ===== */
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #dfeaff;
+    margin-top: auto;
+    font-size: 14px;
+}
+
+
+/* ===== АДАПТИВ ===== */
+
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .cruise-card {
+        width: 90%;
+    }
+
+    .booking-wrapper {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .profile-table,
+    .admin-table {
+        font-size: 14px;
+    }
+
+    .deck-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
